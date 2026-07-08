@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="Clock.css">
+</head>
+<body>
+    <div class="dashboard">
+        <div class="clock-card">
+            <h1 id="digitalClock"></h1>
+            <h3 id="date"></h3>
+        </div>
+
+        <div class="analog-card">
+            <canvas id="analogCanvas"></canvas>
+        </div>
+
+        <div class="world-clock">
+            <h2>World Time</h2>
+            <div id="worldClocks"></div>
+        </div>
+
+        <div class="weather">
+            <h2>Weather</h2>
+        <div class="weather-controls">
+            <button id="refreshWeather">Refresh Weather</button>
+            <button id="speakTimeBtn">Speak Time</button>
+        </div>
+        <div id="weatherInfo">Loading weather...</div>
+        <div class="alarm-section">
+            <input type="time" id="alarmTime">
+            <button type="button" onclick="setAlarm()">Set Alarm</button>
+            <button type="button" id="stopAlarmBtn">Stop Alarm</button>
+        </div>
+
+        <div class="stopwatch">
+            <span id="sw">00:00:00.000</span>
+        </div>
+    </div>
+
+    <script src="Clock.js"></script>
+    <script src="world.js"></script>
+    <script src="alarm.js"></script>
+    <script src="voice.js"></script>
+    <script src="weather.js"></script>
+</body>
+</html>
